@@ -7,10 +7,10 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // Mark active nav link based on current page
-  const current = window.location.pathname.split('/').pop() || 'index.html';
+  const current = window.location.pathname.split('/').pop() || '/';
   document.querySelectorAll('.nav-links a').forEach(a => {
     const href = a.getAttribute('href');
-    if (href === current || (current === '' && href === 'index.html')) {
+    if (href === current || (current === 'index.html' && href === '/')) {
       a.classList.add('active');
     }
   });
